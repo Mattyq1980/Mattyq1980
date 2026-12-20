@@ -4,7 +4,7 @@
 
 **Local AI assistant · Python, SQLite and llama.cpp**
 
-When an assistant says it has found a problem, I want to know what evidence would change its mind. MOTHER is a persistent assistant. In a separate research build I tested whether it could make a prediction, inspect a measurement and revise its own explanation.
+MOTHER is a persistent assistant. In a separate research build I tested whether it could make a prediction, inspect a measurement and revise its own explanation.
 
 ![A model makes a measurable prediction. A bounded instrument returns an observation. The model compares it with its prediction and a researcher checks the proposed fix.](../images/research.png)
 

@@ -4,7 +4,7 @@
 
 **World Studio · Interior Designer · Land Designer**
 
-The same action, moving an object, means something different to a server operator, a player furnishing a room and a planner checking a plot. I wanted each person to see what they could change and when that change would take effect.
+In DayZ Ops, staff can edit a map, players can furnish a home and planners can check a plot boundary. Each editor has its own rules for what can change and when a change reaches the server.
 
 ## World Studio
 

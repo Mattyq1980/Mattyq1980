@@ -6,7 +6,7 @@
 
 ![The survivor on a street in Russetmill, with a church and a spire ahead](../images/bar.webp)
 
-*Russetmill, an earlier town build. I wanted the player to be able to navigate by a skyline as well as a marker on a map.*
+*An earlier build of Russetmill. The church spire is visible above the rooftops from the approach road.*
 
 The scale of this game changes quickly. On foot, the player sees the kerb, the height of a step and how a pack sits on a character. From a car, the same scene has to appear quickly enough to drive through. I use both views to judge a build.
 
@@ -32,7 +32,7 @@ Each bar shows the slowest interval in roughly 35 metres. The four orange stretc
 | Within 130 m of the boundary | 410 | 33.3 ms | 33.4 ms | 50.1 ms |
 | Beyond the crossing | 7,711 | 33.3 ms | 50.1 ms | 166.7 ms |
 
-The browser loaded 61 detailed sections and evicted 21. It recorded **zero loading frames, missing nearby terrain samples or failed terrain requests**. The worst pause came about 4.85 km into the drive, well past the crossing. That is where I’d start the next performance investigation. Other devices and cold starts need separate tests.
+The browser loaded 61 detailed sections and evicted 21. It recorded **zero loading frames, missing nearby terrain samples or failed terrain requests**. The worst pause came about 4.85 km into the drive, well past the crossing. Other devices and cold starts need separate tests.
 
 ![Looking back along the road from the inn at Fell End](../images/fell-end.jpg)
 
@@ -44,7 +44,7 @@ The browser loaded 61 detailed sections and evicted 21. It recorded **zero loadi
 | --- | --- |
 | ![Kestrel GT outside an Ashvale building](../images/kestrel.webp) | ![Hands on the steering wheel and dashboard on the road near Blackpine](../images/cabin.webp) |
 
-These earlier Ashvale captures show two checks I care about. From outside, the tyres should meet the road convincingly. From the seat, the hands, steering wheel and gauges should read as parts of the same vehicle.
+These earlier Ashvale captures show two checks on the vehicle model. From outside, the tyres should meet the road convincingly. From the seat, the hands, steering wheel and gauges should read as parts of the same vehicle.
 
 ## Selected milestones
 
