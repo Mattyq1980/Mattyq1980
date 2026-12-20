@@ -37,10 +37,10 @@ I’m also building [Humanity Expired](projects/humanity-expired.md), a survival
 
 | [Mallowville](https://mallowville.space/start) | [PC Arcade](projects/pc-arcade.md) |
 | --- | --- |
-| [![Mallowville’s living room in the public solo game](images/mallowville-solo.jpg)](https://mallowville.space/start) | [![Orchard Reels in its green and brass cabinet](images/orchard-reels.jpg)](projects/orchard-reels.md) |
+| [![Mallowville’s living room in the public solo game](images/mallowville-solo.jpg)](https://mallowville.space/start) | [![Amsoft Fruit Machine in its illuminated PC cabinet](images/fruit-machine.jpg)](https://github.com/Mattyq1980/fruit-machine-pc) |
 | [Play free in your browser](https://mallowville.space/start) · Explore and decorate 14 rooms. [How the family version works](projects/mallowville.md) | [Download six free PC games](https://raw.githubusercontent.com/Mattyq1980/Mattyq1980/main/downloads/PC-Arcade.zip) · Extract the ZIP and open **PLAY.html**. |
 
-**[Orchard Reels](projects/orchard-reels.md)** started as a game for the DayZ Ops arcade. The [standalone PC download](https://raw.githubusercontent.com/Mattyq1980/Mattyq1980/main/downloads/Orchard-Reels.zip) is a fan tribute to the Amsoft era of the Amstrad CPC 464. It plays offline with pretend credits.
+**[Fruit Machine · CPC 464 Fan Edition](https://github.com/Mattyq1980/fruit-machine-pc)** · I built a modern cabinet for the Amsoft game in the DayZ Ops arcade. The [free standalone PC edition](https://github.com/Mattyq1980/fruit-machine-pc/releases/download/v1.0.0/Fruit-Machine-PC.zip) keeps the reels, holds, nudges and Winner Spinners. It works offline with play credits.
 
 ## Sonora Studio · First takes
 
