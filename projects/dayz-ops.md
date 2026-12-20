@@ -6,6 +6,12 @@
 
 I run DayZ servers and build tools for players and staff across Chernarus, Livonia and Nasdara. The work brings together player accounts, maps, property, rewards and support. A player can be using a phone while the game runs on an Xbox. The dashboard has to tell them which changes have actually reached the world.
 
+## Community scale
+
+At the **20 December 2026** check, the retained event logs for Chernarus, Livonia and Nasdara contained **13,767 distinct player IDs**. Of those, **2,067** appeared in events dated from 20 November through the time of the check on 20 December.
+
+I counted each recorded ID once across all three maps. The oldest retained entries date from December 2025 on Chernarus, July 2026 on Livonia and October 2026 on Nasdara. The count includes only identifiers matching the 40-character hexadecimal format. It measures IDs seen in the logs. It can’t establish the number of individual people, registered dashboard users or simultaneous players.
+
 ## One home, one return
 
 Consider a player who changes their mind about a home just before the seven-day deadline. They ask for a return, lose their connection and come back after the deadline. The system needs to remember when they asked, recognise the same home and prevent a second payment.
