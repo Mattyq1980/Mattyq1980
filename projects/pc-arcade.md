@@ -9,8 +9,8 @@ On Windows, right-click the ZIP, choose **Extract All** and open **PLAY.html**. 
 | Amsoft Fruit Machine | Copter Force |
 | --- | --- |
 | ![Amsoft Fruit Machine](../images/fruit-machine.jpg) | ![Copter Force](../images/arcade/Copter-Force.jpg) |
-| Try the illuminated CPC 464 fan cabinet with reel holds, nudges and Winner Spinners. | Pilot a helicopter on rescue and combat missions. Follow the yellow arrow. |
-| Click SPIN · Use − and + for stake | Enter twice · WASD to fly · Click to fire |
+| Turn the 3D cabinet or switch to player view with V. Try holds, nudges and Winner Spinners. | Pilot a helicopter on rescue and combat missions. Follow the yellow arrow. |
+| Space to spin · Use − and + for stake | Enter twice · WASD to fly · Click to fire |
 
 | Portal Snake | Zombie Platformer |
 | --- | --- |
@@ -29,7 +29,7 @@ On Windows, right-click the ZIP, choose **Extract All** and open **PLAY.html**. 
 - **Copter Force** uses 1, 2 and 3 for weapons. Press Space to land or take off. Follow the yellow arrow towards your current objective.
 - **Zombie Platformer** lets you jump again in mid-air. Use Shift to dash and E to toggle automatic fire.
 - **Portal Snake**, **Copter Force** and **Zombie Platformer** pause and resume with P.
-- **[Amsoft Fruit Machine](https://github.com/Mattyq1980/fruit-machine-pc)** also has a [single-game download](https://github.com/Mattyq1980/fruit-machine-pc/releases/download/v1.0.0/Fruit-Machine-PC.zip). Play credits are free and only last for the session.
+- **[Amsoft Fruit Machine](https://github.com/Mattyq1980/fruit-machine-pc)** also has a [single-game download](https://github.com/Mattyq1980/fruit-machine-pc/releases/download/v2.0.0/Fruit-Machine-PC.zip). Play credits are free and only last for the session.
 
 Keep the folders together. You can also open any file in the games folder directly in a recent desktop browser. These games are free to download and play for personal use.
 

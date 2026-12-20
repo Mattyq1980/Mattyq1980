@@ -37,10 +37,10 @@ I’m also building [Humanity Expired](projects/humanity-expired.md), a survival
 
 | [Mallowville](https://mallowville.space/start) | [PC Arcade](projects/pc-arcade.md) |
 | --- | --- |
-| [![Mallowville’s living room in the public solo game](images/mallowville-solo.jpg)](https://mallowville.space/start) | [![Amsoft Fruit Machine in its illuminated PC cabinet](images/fruit-machine.jpg)](https://github.com/Mattyq1980/fruit-machine-pc) |
+| [![Mallowville’s living room in the public solo game](images/mallowville-solo.jpg)](https://mallowville.space/start) | [![Amsoft Fruit Machine in its 3D PC cabinet](images/fruit-machine.jpg)](https://github.com/Mattyq1980/fruit-machine-pc) |
 | [Play free in your browser](https://mallowville.space/start) · Explore and decorate 14 rooms. [How the family version works](projects/mallowville.md) | [Download six free PC games](https://raw.githubusercontent.com/Mattyq1980/Mattyq1980/main/downloads/PC-Arcade.zip) · Extract the ZIP and open **PLAY.html**. |
 
-**[Fruit Machine · CPC 464 Fan Edition](https://github.com/Mattyq1980/fruit-machine-pc)** · I built a modern cabinet for the Amsoft game in the DayZ Ops arcade. The [free standalone PC edition](https://github.com/Mattyq1980/fruit-machine-pc/releases/download/v1.0.0/Fruit-Machine-PC.zip) keeps the reels, holds, nudges and Winner Spinners. It works offline with play credits.
+**[Fruit Machine · CPC 464 Fan Edition](https://github.com/Mattyq1980/fruit-machine-pc)** · I built a 3D version of my DayZ Ops fruit machine. Drag the cabinet to turn it and hold down a button to see it sink into the deck. The [free standalone PC edition](https://github.com/Mattyq1980/fruit-machine-pc/releases/download/v2.0.0/Fruit-Machine-PC.zip) keeps the reels, holds, nudges and Winner Spinners. It works offline with play credits.
 
 ## Sonora Studio · First takes
 
