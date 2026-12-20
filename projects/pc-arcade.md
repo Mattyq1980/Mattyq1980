@@ -2,14 +2,16 @@
 
 # PC Arcade
 
+**[Download Copter Force on its own](https://raw.githubusercontent.com/Mattyq1980/Mattyq1980/main/downloads/Copter-Force.zip)** · Extract the ZIP and open **Copter-Force.html**. Press Enter twice to fly, then **V** for the close view. Requires WebGL 2.
+
 **[Download all six games for free](https://raw.githubusercontent.com/Mattyq1980/Mattyq1980/main/downloads/PC-Arcade.zip)**
 
-On Windows, right-click the ZIP, choose **Extract All** and open **PLAY.html**. Pick a game. It opens in a new browser tab, so you can close it to return to the menu. No installer, account or connection required after download.
+For the full collection on Windows, right-click the ZIP, choose **Extract All** and open **PLAY.html**. Pick a game. It opens in a new browser tab, so you can close it to return to the menu. No installer, account or connection required after download.
 
 | Amsoft Fruit Machine | Copter Force |
 | --- | --- |
 | ![Amsoft Fruit Machine](../images/fruit-machine.jpg) | ![Copter Force](../images/arcade/Copter-Force.jpg) |
-| Turn the 3D cabinet or switch to player view with V. Try holds, nudges and Winner Spinners. | Fly ten 3D missions across four landscapes. Scan sites, rescue survivors and fight patrols. |
+| Turn the 3D cabinet or switch to player view with V. Try holds, nudges and Winner Spinners. | Fly an Apache-style helicopter over ten island missions, from radar strikes to rescues. |
 | Space to spin · Use − and + for stake | Enter twice · WASD to fly · Click to fire |
 
 | Portal Snake | Zombie Platformer |
@@ -35,7 +37,13 @@ Keep the folders together. You can also open any file in the games folder direct
 
 ## Inside the arcade
 
-I kept the original controls for Copter Force and built the new flight view in 3D. Try **Eye in the Sky** to practise hovering over a scan site. **Lifeline** combines reconnaissance, combat and a rescue. Land on the H to repair, refuel and rearm.
+I kept the original flight controls for Copter Force and built the new flight view in 3D. Try **Eye in the Sky** to practise hovering over a scan site. **Lifeline** combines reconnaissance, combat and a rescue. Land on the H to repair, refuel and rearm.
+
+Press **V** for a close view in flight. I modelled a stepped two-seat cockpit, engine pods and wheeled landing gear. The trees move in the wind and bend away from the aircraft as you approach. The flight controls and missions are still arcade-style.
+
+![Low flight over the palms in Copter Force](../images/arcade/Copter-Flight.jpg)
+
+[Download the earlier 3D edition](https://raw.githubusercontent.com/Mattyq1980/Mattyq1980/d444028a74aa1638b586daff2732cb32e5b33879/downloads/PC-Arcade.zip) to compare the two builds.
 
 Portal Snake started as a score chase. The twelve boards give each run two goals, collecting cores and using the portals. Each pair has a number as well as a colour. A jump replenishes the slow-motion meter. Endless mode keeps the original score challenge.
 
