@@ -4,11 +4,13 @@ I run DayZ servers for Xbox players. I built [DayZ Ops](projects/dayz-ops.md) so
 
 I’m also building [Humanity Expired](projects/humanity-expired.md), a survival game set in a fictional British landscape, and [Bramble](projects/bramble.md), a native Windows game engine.
 
-**[Play Humanity Expired](https://humanityexpired.com/play)** · Try the temporary Alder Valley driving session in a desktop browser. The game is under construction and progress may be lost.
+**[Play Humanity Expired](https://humanityexpired.com/play)** · Open the game in a desktop browser. The game is under construction and progress may be lost.
 
 [MOTHER · AI experiment](projects/mother.md)　 /　 [DayZ Ops · Community figures](projects/dayz-ops.md#community-scale)　 /　 [Free games](projects/pc-arcade.md)　 /　 [Music](projects/sonora-sessions.md)
 
 [![A survivor looking across a woodland camp in Humanity Expired](images/lookout.webp)](projects/humanity-expired.md)
+
+**[South Pier Ferris wheel · Before and after](projects/humanity-expired.md#south-pier-ferris-wheel)** · At the boarding gate, the steel floor looked blurred. From the promenade, the wheel lost its bracing. Four pairs of screenshots show what changed.
 
 **[Driving from Alder Valley to Fell End](projects/humanity-expired.md#the-drive-to-fell-end)** · On a 5.23 km test drive in version 0.5.8, the car crossed into the next region without a loading screen. The longest pause came much later. The case study shows the route, frame times and where the game still stutters.
 
